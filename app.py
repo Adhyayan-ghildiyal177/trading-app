@@ -12,7 +12,7 @@ import plotly.graph_objects as go
 # PAGE CONFIG
 # =========================================================
 st.set_page_config(
-    page_title="BAJRABHANU Trading Desk",
+    page_title="Adhyayan Trading app",
     page_icon="📈",
     layout="wide"
 )
