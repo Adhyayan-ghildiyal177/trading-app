@@ -422,7 +422,7 @@ def get_current_price(symbol):
 # =========================================================
 st.markdown("""
 <div class="premium-card">
-    <div class="main-title">📈 BAJRABHANU Trading Desk</div>
+    <div class="main-title">📈 Adhyayan Trading app
     <div class="sub-title">
         Stock Analysis • Watchlist • Educational Signal • Paper Trading • P/L Tracker
     </div>
@@ -831,6 +831,6 @@ elif page == "Reports":
 st.markdown("""
 <br>
 <div style="text-align:center; color:#cbd5e1; font-size:13px;">
-    © BAJRABHANU Trading Desk | Educational Trading & Analysis Application
+    © Adhyayan Trading app| Educational Trading & Analysis Application
 </div>
 """, unsafe_allow_html=True)
